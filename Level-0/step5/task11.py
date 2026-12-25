@@ -1,0 +1,6 @@
+str1 = ord(input())
+str2 = ord(input())
+str3 = ord(input())
+str4 = ord(input())
+str5 = ord(input())
+print(str1 + str2 + str3 + str4 + str5)
